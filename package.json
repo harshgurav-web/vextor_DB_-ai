@@ -1,0 +1,12 @@
+{
+  "name": "vectordb-js",
+  "version": "1.0.0",
+  "description": "VectorDB HNSW+RAG converted to JavaScript/Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
